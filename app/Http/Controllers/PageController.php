@@ -6,24 +6,24 @@ use Illuminate\Http\Request;
 
 class PageController extends Controller
 {
-    public function main()
+    public function home()
     {
-        return view('main');
+        return view('site.home');
     }
     public function contacts()
     {
-        return view('contacts');
+        return view('site.home');
     }
     public function contractors()
     {
-        return view('contractors');
+        return view('contractors.index');
     }
     public function services()
     {
-        return view('services');
+        return view('services.index');
     }
     public function howItWorks()
     {
-        return view('how-it-works');
+        return view('site.how-it-works');
     }
 }
